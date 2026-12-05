@@ -51,7 +51,7 @@
       "en": "SMASH LAB CLASSIC",
       "descAr": "صوص لاب، أمريكان تشيز، خيار مخلل، ومعاها بطاطس.",
       "descEn": "Lab sauce, American cheese, pickles, served with fries.",
-      "price": 130,
+      "price": 145,
       "image": "/assets/images/smash-classic.webp",
       "featured": true,
       "hidden": false,
@@ -60,7 +60,7 @@
           "code": "S",
           "ar": "سنجل",
           "en": "Single",
-          "price": 130
+          "price": 145
         },
         {
           "code": "D",
