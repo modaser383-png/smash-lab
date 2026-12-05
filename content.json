@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-05T09:53:45.495Z",
+  "restaurant": {
+    "phone": "+201125184747",
+    "phoneDisplay": "01125184747",
+    "whatsapp": "201125184747",
+    "address": {
+      "ar": "الكوثر، عقار رقم 308، خلف بنك التعمير والإسكان، متفرع من شارع المعتز بالله، الغردقة، البحر الأحمر، مصر",
+      "en": "El Kawther, Building 308, behind the Housing & Development Bank, off El Moataz Bellah St., Hurghada, Red Sea, Egypt"
+    },
+    "shortAddress": {
+      "ar": "الكوثر · عقار 308 · الغردقة",
+      "en": "El Kawther · Bldg 308 · Hurghada"
+    },
+    "hours": {
+      "ar": "يومياً من 12 الظهر لحد 3 الفجر",
+      "en": "Daily, 12 PM to 3 AM"
+    },
+    "mapsShort": "https://maps.app.goo.gl/Wyf2p1FtSXyqj3YB6",
+    "mapsPlace": "https://www.google.com/maps/search/?api=1&query=SMASH+LAB+BURGER&query_place_id=ChIJCdVue0GHUhQRXXPLcqWs1MU",
+    "deliveryFee": 50
+  },
+  "categories": [
+    {
+      "id": "smash",
+      "ar": "سماش برجر",
+      "en": "SMASH BURGERS"
+    },
+    {
+      "id": "fries",
+      "ar": "سماش فرايز",
+      "en": "SMASH FRIES"
+    },
+    {
+      "id": "chicken",
+      "ar": "تشيكن فرايز",
+      "en": "CHICKEN FRIES"
+    },
+    {
+      "id": "drinks",
+      "ar": "مشروبات",
+      "en": "BEVERAGES"
+    }
+  ],
+  "products": [
+    {
+      "id": "smash-classic",
+      "cat": "smash",
+      "ar": "سماش لاب كلاسيك",
+      "en": "SMASH LAB CLASSIC",
+      "descAr": "صوص لاب، أمريكان تشيز، خيار مخلل، ومعاها بطاطس.",
+      "descEn": "Lab sauce, American cheese, pickles, served with fries.",
+      "price": 130,
+      "image": "/assets/images/smash-classic.webp",
+      "featured": true,
+      "hidden": false,
+      "sizes": [
+        {
+          "code": "S",
+          "ar": "سنجل",
+          "en": "Single",
+          "price": 130
+        },
+        {
+          "code": "D",
+          "ar": "دوبل",
+          "en": "Double",
+          "price": 185
+        },
+        {
+          "code": "T",
+          "ar": "تريبل",
+          "en": "Triple",
+          "price": 250
+        },
+        {
+          "code": "Q",
+          "ar": "كواد",
+          "en": "Quad",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "id": "smash-fire",
+      "cat": "smash",
+      "ar": "سماش لاب فاير",
+      "en": "SMASH LAB FIRE",
+      "descAr": "صوص شيدر، سويت شيلي، هالبينو، خيار مخلل، ومعاها بطاطس.",
+      "descEn": "Cheddar sauce, sweet chili, jalapeño, pickles, served with fries.",
+      "price": 120,
+      "image": "/assets/images/smash-fire.webp",
+      "featured": false,
+      "hidden": false,
+      "sizes": [
+        {
+          "code": "S",
+          "ar": "سنجل",
+          "en": "Single",
+          "price": 120
+        },
+        {
+          "code": "D",
+          "ar": "دوبل",
+          "en": "Double",
+          "price": 180
+        },
+        {
+          "code": "T",
+          "ar": "تريبل",
+          "en": "Triple",
+          "price": 245
+        },
+        {
+          "code": "Q",
+          "ar": "كواد",
+          "en": "Quad",
+          "price": 295
+        }
+      ]
+    },
+    {
+      "id": "smash-mushroom",
+      "cat": "smash",
+      "ar": "سماش لاب مشروم",
+      "en": "SMASH LAB MUSHROOM",
+      "descAr": "موتزاريلا، باربكيو، مشروم، بصل مكرمل، ومعاها بطاطس.",
+      "descEn": "Mozzarella, BBQ, mushroom, caramelized onions, served with fries.",
+      "price": 150,
+      "image": "/assets/images/smash-mushroom.webp",
+      "featured": false,
+      "hidden": false,
+      "sizes": [
+        {
+          "code": "S",
+          "ar": "سنجل",
+          "en": "Single",
+          "price": 150
+        },
+        {
+          "code": "D",
+          "ar": "دوبل",
+          "en": "Double",
+          "price": 210
+        },
+        {
+          "code": "T",
+          "ar": "تريبل",
+          "en": "Triple",
+          "price": 280
+        },
+        {
+          "code": "Q",
+          "ar": "كواد",
+          "en": "Quad",
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": "smash-bacon",
+      "cat": "smash",
+      "ar": "سماش لاب بيكون",
+      "en": "SMASH LAB BACON",
+      "descAr": "بيف بيكون، مايونيز مدخن، جبنة كريمي مدخنة، خيار مخلل، ومعاها بطاطس.",
+      "descEn": "Beef bacon, smoked mayo, smoked cream cheese, pickles, served with fries.",
+      "price": 150,
+      "image": "/assets/images/smash-bacon.webp",
+      "featured": true,
+      "hidden": false,
+      "sizes": [
+        {
+          "code": "S",
+          "ar": "سنجل",
+          "en": "Single",
+          "price": 150
+        },
+        {
+          "code": "D",
+          "ar": "دوبل",
+          "en": "Double",
+          "price": 210
+        },
+        {
+          "code": "T",
+          "ar": "تريبل",
+          "en": "Triple",
+          "price": 280
+        },
+        {
+          "code": "Q",
+          "ar": "كواد",
+          "en": "Quad",
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": "smash-fries",
+      "cat": "fries",
+      "ar": "سماش فرايز",
+      "en": "SMASH FRIES",
+      "descAr": "بطاطس، صوص شيدر، سماش برجر، وهالبينو.",
+      "descEn": "Fries, cheddar sauce, smash burger, jalapeño.",
+      "price": 130,
+      "image": "/assets/images/smash-fries.webp",
+      "featured": true,
+      "hidden": false,
+      "sizes": [
+        {
+          "code": "S",
+          "ar": "سنجل",
+          "en": "Single",
+          "price": 130
+        },
+        {
+          "code": "D",
+          "ar": "دوبل",
+          "en": "Double",
+          "price": 180
+        }
+      ]
+    },
+    {
+      "id": "crunch-lab-fries",
+      "cat": "chicken",
+      "ar": "كرنش لاب فرايز",
+      "en": "CRUNCH LAB FRIES",
+      "descAr": "بطاطس، صوص شيدر، دجاج مقرمش، وهالبينو.",
+      "descEn": "Fries, cheddar sauce, crispy chicken, jalapeño.",
+      "price": 160,
+      "image": "/assets/images/crunch-fries.webp",
+      "featured": false,
+      "hidden": false,
+      "sizes": [
+        {
+          "code": "S",
+          "ar": "عادي",
+          "en": "Standard",
+          "price": 160
+        }
+      ]
+    },
+    {
+      "id": "cheddar-fries",
+      "cat": "fries",
+      "ar": "شيدر فرايز",
+      "en": "CHEDDAR FRIES",
+      "descAr": "بطاطس بصوص شيدر زيادة.",
+      "descEn": "Fries with extra cheddar sauce.",
+      "price": 75,
+      "image": "/assets/images/cheddar-fries.webp",
+      "featured": false,
+      "hidden": false,
+      "sizes": []
+    },
+    {
+      "id": "fries-packet",
+      "cat": "fries",
+      "ar": "باكيت بطاطس",
+      "en": "FRIES PACKET",
+      "descAr": "باكيت بطاطس مقلية.",
+      "descEn": "Packet of french fries.",
+      "price": 40,
+      "image": "/assets/images/fries-packet.webp",
+      "featured": false,
+      "hidden": false,
+      "sizes": []
+    },
+    {
+      "id": "soft-drinks",
+      "cat": "drinks",
+      "ar": "مشروب غازي",
+      "en": "SOFT DRINK",
+      "descAr": "مشروب غازي ساقع.",
+      "descEn": "Chilled soft drink.",
+      "price": 25,
+      "image": "/assets/images/soft-drink.webp",
+      "featured": false,
+      "hidden": false,
+      "sizes": []
+    },
+    {
+      "id": "water",
+      "cat": "drinks",
+      "ar": "مياه معدنية",
+      "en": "WATER",
+      "descAr": "مياه معدنية.",
+      "descEn": "Mineral water.",
+      "price": 15,
+      "image": "/assets/images/water.webp",
+      "featured": false,
+      "hidden": false,
+      "sizes": []
+    }
+  ],
+  "addons": [
+    {
+      "id": "bacon",
+      "ar": "بيكون",
+      "en": "Beef Bacon",
+      "price": 40
+    },
+    {
+      "id": "mushroom",
+      "ar": "مشروم",
+      "en": "Mushroom",
+      "price": 40
+    },
+    {
+      "id": "lab-sauce",
+      "ar": "صوص لاب",
+      "en": "Lab Sauce",
+      "price": 30
+    },
+    {
+      "id": "american-cheese",
+      "ar": "أمريكان تشيز",
+      "en": "American Cheese",
+      "price": 30
+    },
+    {
+      "id": "cheddar-sauce",
+      "ar": "صوص شيدر",
+      "en": "Cheddar Sauce",
+      "price": 30
+    },
+    {
+      "id": "smoked-mayo",
+      "ar": "مايونيز مدخن",
+      "en": "Smoked Mayo",
+      "price": 25
+    },
+    {
+      "id": "ranch",
+      "ar": "رانش",
+      "en": "Ranch",
+      "price": 25
+    },
+    {
+      "id": "sweet-chili",
+      "ar": "سويت شيلي",
+      "en": "Sweet Chili",
+      "price": 25
+    },
+    {
+      "id": "bbq",
+      "ar": "باربكيو",
+      "en": "BBQ",
+      "price": 25
+    },
+    {
+      "id": "caramelized-onions",
+      "ar": "بصل مكرمل",
+      "en": "Caramelized Onions",
+      "price": 20
+    }
+  ],
+  "copy": {
+    "ar": {
+      "dir": "rtl",
+      "nav.home": "الرئيسية",
+      "nav.menu": "المنيو",
+      "nav.cart": "السلة",
+      "nav.reserve": "احجز",
+      "nav.info": "المطعم",
+      "hero.tag": "الغردقة · البحر الأحمر",
+      "hero.line1": "SMASH LAB",
+      "hero.line2": "BURGER",
+      "hero.slogan": "THE PERFECT SMASH, EVERY TIME",
+      "hero.desc": "لحمة بلدي تُفرم كل يوم، تتكبس على الصاج سخن، وتوصلك سخنة.",
+      "hero.cta1": "اطلب دلوقتي",
+      "hero.cta2": "احجز طاولة",
+      "hero.scroll": "انزل تحت",
+      "best.title": "الأكثر طلباً",
+      "best.sub": "اللي الناس بترجعله كل مرة",
+      "best.all": "شوف المنيو كله",
+      "numbers.title": "أرقام سريعة",
+      "pin.eyebrow": "من المطبخ",
+      "why.title": "ليه سماش لاب؟",
+      "why.sub": "تفاصيل صغيرة بتفرق في كل قضمة",
+      "visit.title": "هنستناك تنورنا",
+      "visit.sub": "قاعدين في الكوثر علشانك لحد الفجر",
+      "visit.address": "العنوان",
+      "visit.hours": "المواعيد",
+      "visit.contact": "كلمنا",
+      "visit.directions": "الاتجاهات",
+      "visit.call": "اتصال",
+      "visit.whatsapp": "واتساب",
+      "menu.title": "المنيو",
+      "menu.sub": "اختار اللي نفسك فيه، ظبّط الحجم والإضافات، وابعتهالنا.",
+      "menu.search": "دوّر على برجر، بطاطس، مشروب…",
+      "menu.all": "الكل",
+      "menu.empty": "القسم ده لسه فاضي.",
+      "menu.noResults": "مفيش حاجة بالاسم ده.",
+      "menu.add": "أضف",
+      "menu.from": "من",
+      "product.back": "رجوع",
+      "product.size": "الحجم",
+      "product.chooseSize": "اختار الحجم",
+      "product.addons": "إضافات",
+      "product.qty": "الكمية",
+      "product.notes": "ملاحظات",
+      "product.notesPh": "مثال: بدون مخلل، صوص زيادة…",
+      "product.add": "أضف للسلة",
+      "product.added": "اتضاف للسلة",
+      "product.notFound": "المنتج مش موجود.",
+      "product.backToMenu": "رجوع للمنيو",
+      "cart.title": "السلة",
+      "cart.empty": "سلتك فاضية",
+      "cart.emptySub": "اختار برجرك المفضل وابدأ الطلب.",
+      "cart.browse": "تصفّح المنيو",
+      "cart.subtotal": "المجموع الفرعي",
+      "cart.delivery": "التوصيل",
+      "cart.total": "الإجمالي",
+      "cart.clear": "تفريغ السلة",
+      "cart.method": "طريقة الاستلام",
+      "cart.deliveryOpt": "توصيل",
+      "cart.pickupOpt": "استلام من المطعم",
+      "cart.details": "بيانات الطلب",
+      "cart.name": "الاسم",
+      "cart.namePh": "اسمك",
+      "cart.phone": "رقم الموبايل",
+      "cart.phonePh": "01xxxxxxxxx",
+      "cart.address": "العنوان",
+      "cart.addressPh": "المنطقة، الشارع، رقم العقار",
+      "cart.extra": "ملاحظات إضافية",
+      "cart.extraPh": "أي تعليمات للطلب",
+      "cart.send": "أرسل الطلب على واتساب",
+      "cart.sendNote": "هيفتح واتساب برسالة الطلب جاهزة. راجعها وابعت.",
+      "cart.needFields": "كمّل الاسم والرقم والعنوان الأول.",
+      "cart.prepared": "الطلب جاهز على واتساب — راجعه وابعت.",
+      "cart.item": "صنف",
+      "cart.items": "أصناف",
+      "cart.free": "مجاناً",
+      "reserve.title": "احجز طاولة",
+      "reserve.sub": "اختار اليوم والميعاد، وإحنا نأكدلك على واتساب.",
+      "reserve.name": "الاسم",
+      "reserve.namePh": "اسمك",
+      "reserve.phone": "رقم الموبايل",
+      "reserve.phonePh": "01xxxxxxxxx",
+      "reserve.guests": "عدد الأشخاص",
+      "reserve.date": "اليوم",
+      "reserve.time": "الميعاد",
+      "reserve.notes": "ملاحظات",
+      "reserve.notesPh": "مناسبة، طاولة برّه، أي حاجة تحب تقولها",
+      "reserve.confirm": "أكد الحجز على واتساب",
+      "reserve.note": "الحجز بيتأكد لما المطعم يرد عليك.",
+      "reserve.needFields": "كمّل الاسم والرقم واختار اليوم والميعاد.",
+      "reserve.prepared": "الحجز جاهز على واتساب — راجعه وابعت.",
+      "reserve.person": "فرد",
+      "reserve.persons": "أفراد",
+      "info.title": "المطعم",
+      "info.storyTitle": "عن سماش لاب",
+      "info.story": "سماش لاب بدأ من فكرة واحدة: برجر يتعمل صح. لحمة بلدي طازة بتتفرم كل يوم، بتتكبس على صاج سخن جداً، وبتتحط في خبز بريوش محمّص بالسمنة. الصوصات بتتعمل في المطبخ عندنا، والطلب بيتبني لحظة ما توصله.",
+      "info.hours": "المواعيد",
+      "info.address": "العنوان",
+      "info.contact": "تواصل",
+      "info.map": "موقعنا على الخريطة",
+      "info.directions": "الاتجاهات",
+      "info.call": "اتصال",
+      "info.whatsapp": "واتساب",
+      "info.pdf": "المنيو الأصلي (PDF)",
+      "info.links": "كل روابطنا",
+      "info.openNow": "مفتوح الآن",
+      "info.closedNow": "مقفول حالياً",
+      "footer.tagline": "برجر سماش في الغردقة. لحمة بلدي، صاج سخن، وخبز بريوش بالسمنة.",
+      "footer.nav": "الصفحات",
+      "footer.contact": "تواصل",
+      "footer.rights": "جميع الحقوق محفوظة",
+      "footer.made": "الغردقة، البحر الأحمر",
+      "common.back": "رجوع",
+      "common.loading": "لحظة…",
+      "common.currency": "ج.م"
+    },
+    "en": {
+      "dir": "ltr",
+      "nav.home": "Home",
+      "nav.menu": "Menu",
+      "nav.cart": "Cart",
+      "nav.reserve": "Book",
+      "nav.info": "The Place",
+      "hero.tag": "HURGHADA · RED SEA",
+      "hero.line1": "SMASH LAB",
+      "hero.line2": "BURGER",
+      "hero.slogan": "THE PERFECT SMASH, EVERY TIME",
+      "hero.desc": "Local beef ground daily, smashed on a hot griddle, delivered hot.",
+      "hero.cta1": "Order now",
+      "hero.cta2": "Book a table",
+      "hero.scroll": "Scroll",
+      "best.title": "Best sellers",
+      "best.sub": "What people keep coming back for",
+      "best.all": "See the full menu",
+      "numbers.title": "By the numbers",
+      "pin.eyebrow": "From the kitchen",
+      "why.title": "Why SMASH LAB?",
+      "why.sub": "The small details you taste in every bite",
+      "visit.title": "Come see us",
+      "visit.sub": "We are in El Kawther for you until dawn.",
+      "visit.address": "Address",
+      "visit.hours": "Hours",
+      "visit.contact": "Call us",
+      "visit.directions": "Directions",
+      "visit.call": "Call",
+      "visit.whatsapp": "WhatsApp",
+      "menu.title": "Menu",
+      "menu.sub": "Pick what you want, choose your size and extras, send it over.",
+      "menu.search": "Search burger, fries, drinks…",
+      "menu.all": "All",
+      "menu.empty": "This section is empty for now.",
+      "menu.noResults": "Nothing matches that.",
+      "menu.add": "Add",
+      "menu.from": "From",
+      "product.back": "Back",
+      "product.size": "Size",
+      "product.chooseSize": "Choose a size",
+      "product.addons": "Extras",
+      "product.qty": "Quantity",
+      "product.notes": "Notes",
+      "product.notesPh": "e.g. no pickles, extra sauce…",
+      "product.add": "Add to cart",
+      "product.added": "Added to cart",
+      "product.notFound": "Product not found.",
+      "product.backToMenu": "Back to menu",
+      "cart.title": "Cart",
+      "cart.empty": "Your cart is empty",
+      "cart.emptySub": "Pick your burger and start the order.",
+      "cart.browse": "Browse the menu",
+      "cart.subtotal": "Subtotal",
+      "cart.delivery": "Delivery",
+      "cart.total": "Total",
+      "cart.clear": "Clear cart",
+      "cart.method": "How do you want it",
+      "cart.deliveryOpt": "Delivery",
+      "cart.pickupOpt": "Pickup",
+      "cart.details": "Your details",
+      "cart.name": "Name",
+      "cart.namePh": "Your name",
+      "cart.phone": "Mobile number",
+      "cart.phonePh": "01xxxxxxxxx",
+      "cart.address": "Address",
+      "cart.addressPh": "Area, street, building number",
+      "cart.extra": "Extra notes",
+      "cart.extraPh": "Anything we should know",
+      "cart.send": "Send the order on WhatsApp",
+      "cart.sendNote": "WhatsApp opens with your order ready. Review it and hit send.",
+      "cart.needFields": "Add your name, number and address first.",
+      "cart.prepared": "Order ready in WhatsApp — review and send.",
+      "cart.item": "item",
+      "cart.items": "items",
+      "cart.free": "Free",
+      "reserve.title": "Book a table",
+      "reserve.sub": "Pick a day and a time, we confirm on WhatsApp.",
+      "reserve.name": "Name",
+      "reserve.namePh": "Your name",
+      "reserve.phone": "Mobile number",
+      "reserve.phonePh": "01xxxxxxxxx",
+      "reserve.guests": "Guests",
+      "reserve.date": "Day",
+      "reserve.time": "Time",
+      "reserve.notes": "Notes",
+      "reserve.notesPh": "Occasion, outside table, anything we should know",
+      "reserve.confirm": "Confirm on WhatsApp",
+      "reserve.note": "The booking is confirmed once the restaurant replies.",
+      "reserve.needFields": "Add your name, number, day and time.",
+      "reserve.prepared": "Booking ready in WhatsApp — review and send.",
+      "reserve.person": "guest",
+      "reserve.persons": "guests",
+      "info.title": "The place",
+      "info.storyTitle": "About SMASH LAB",
+      "info.story": "SMASH LAB started with one idea: a burger done right. Fresh local beef, ground daily, smashed hard on a hot griddle, stacked in buttered brioche. Our sauces are made in house, and every order is built when it comes in.",
+      "info.hours": "Hours",
+      "info.address": "Address",
+      "info.contact": "Contact",
+      "info.map": "Find us on the map",
+      "info.directions": "Directions",
+      "info.call": "Call",
+      "info.whatsapp": "WhatsApp",
+      "info.pdf": "Original menu (PDF)",
+      "info.links": "All our links",
+      "info.openNow": "Open now",
+      "info.closedNow": "Closed now",
+      "footer.tagline": "Smash burgers in Hurghada. Local beef, hot griddle, buttered brioche.",
+      "footer.nav": "Pages",
+      "footer.contact": "Contact",
+      "footer.rights": "All rights reserved",
+      "footer.made": "Hurghada, Red Sea",
+      "common.back": "Back",
+      "common.loading": "One moment…",
+      "common.currency": "EGP"
+    }
+  }
+}
