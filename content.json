@@ -293,26 +293,6 @@
       "featured": false,
       "hidden": false,
       "sizes": []
-    },
-    {
-      "id": "test-burger",
-      "cat": "smash",
-      "ar": "تست برجر",
-      "en": "TEST BURGER",
-      "descAr": "وصف تجريبي للاختبار",
-      "descEn": "Test description",
-      "price": 99,
-      "image": "/assets/images/placeholder.svg",
-      "featured": false,
-      "hidden": false,
-      "sizes": [
-        {
-          "code": "S",
-          "ar": "عادي",
-          "en": "Standard",
-          "price": 99
-        }
-      ]
     }
   ],
   "addons": [
